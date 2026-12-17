@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+@import "./styles/theme.css";
+
+@layer base {
+  html,
+  body {
+    font-family: var(--ui-font-sans);
+    background: var(--ui-canvas);
+    color: var(--ui-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 {
+    font-family: var(--ui-font-display);
+    font-weight: var(--ui-display-weight);
+    letter-spacing: var(--ui-display-tracking);
+    color: var(--ui-strong);
+  }
+  ::selection {
+    background: var(--ui-accent-soft);
+  }
+}
+
+/* Fond pointillé de la scène d'aperçu */
+.canvas-dots {
+  background-color: var(--ui-canvas);
+  background-image: radial-gradient(var(--ui-line-strong) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+/* Simulation du mode sombre des webmails : on inverse, puis on remet les photos à l'endroit. */
+.mail-dark {
+  filter: invert(1) hue-rotate(180deg);
+}
+.mail-dark img {
+  filter: invert(1) hue-rotate(180deg);
+}

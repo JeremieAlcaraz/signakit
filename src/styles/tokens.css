@@ -1,0 +1,223 @@
+/*
+ * Soft UI Lab design tokens.
+ *
+ * Every component reads these --ui-* variables and nothing else.
+ * A theme only redefines variables: switch it with data-theme on any ancestor
+ * ("light" is the default, "dark" and "soft" are built in). `.dark` also works.
+ */
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Surfaces */
+  --ui-canvas: #fafafa;
+  --ui-surface: #ffffff;
+  --ui-surface-2: #f5f5f5;
+  --ui-glass: rgba(255, 255, 255, 0.78);
+  --ui-scrim: rgba(0, 0, 0, 0.18);
+
+  /* Ink scale: one hue, several opacities */
+  --ui-strong: #000000;
+  --ui-ink: rgba(0, 0, 0, 0.88);
+  --ui-body: rgba(0, 0, 0, 0.61);
+  --ui-muted: rgba(0, 0, 0, 0.45);
+  --ui-faint: rgba(0, 0, 0, 0.27);
+  --ui-line: rgba(0, 0, 0, 0.06);
+  --ui-line-strong: rgba(0, 0, 0, 0.11);
+  --ui-hover: rgba(0, 0, 0, 0.045);
+
+  /* Accent */
+  --ui-accent: #2f7be6;
+  --ui-accent-ink: #0058cf;
+  --ui-accent-soft: rgba(0, 96, 226, 0.08);
+  --ui-accent-edge: rgba(0, 96, 226, 0.26);
+  --ui-on-accent: #ffffff;
+  --ui-highlight: rgba(255, 196, 0, 0.28);
+
+  /* Semantic trios: background / edge / ink */
+  --ui-neutral-bg: rgba(0, 0, 0, 0.05);
+  --ui-neutral-edge: rgba(0, 0, 0, 0.11);
+  --ui-neutral-ink: rgba(0, 0, 0, 0.61);
+  --ui-teal-bg: rgba(0, 123, 172, 0.085);
+  --ui-teal-edge: rgba(0, 123, 172, 0.28);
+  --ui-teal-ink: #006a94;
+  --ui-indigo-bg: rgba(91, 91, 214, 0.1);
+  --ui-indigo-edge: rgba(91, 91, 214, 0.3);
+  --ui-indigo-ink: #4a4ac2;
+  --ui-blue-bg: rgba(0, 96, 226, 0.08);
+  --ui-blue-edge: rgba(0, 96, 226, 0.26);
+  --ui-blue-ink: #0058cf;
+  --ui-violet-bg: rgba(142, 78, 198, 0.09);
+  --ui-violet-edge: rgba(142, 78, 198, 0.28);
+  --ui-violet-ink: #7b3fb0;
+  --ui-orange-bg: rgba(255, 156, 0, 0.13);
+  --ui-orange-edge: rgba(214, 120, 0, 0.36);
+  --ui-orange-ink: #b35400;
+  --ui-green-bg: rgba(0, 164, 51, 0.13);
+  --ui-green-edge: rgba(0, 140, 50, 0.34);
+  --ui-green-ink: #007d2e;
+  --ui-red-bg: rgba(245, 43, 0, 0.09);
+  --ui-red-edge: rgba(215, 36, 0, 0.3);
+  --ui-red-ink: #d72400;
+
+  /* Shape */
+  --ui-radius-sm: 5px;
+  --ui-radius: 8px;
+  --ui-radius-lg: 10px;
+  --ui-radius-xl: 12px;
+  --ui-radius-2xl: 20px;
+  --ui-radius-pill: 999px;
+
+  /* Depth: hairline outline plus a tight shadow */
+  --ui-shadow: 0 0 0 0.5px rgba(0, 0, 0, 0.06), 0 1px 1px -1px rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --ui-shadow-hover: 0 0 0 0.5px rgba(0, 0, 0, 0.09), 0 1px 1px -1px rgba(0, 0, 0, 0.12), 0 1px 3px 0 rgba(0, 0, 0, 0.07);
+  --ui-shadow-pop: 0 0 0 0.5px rgba(0, 0, 0, 0.08), 0 12px 28px -10px rgba(0, 0, 0, 0.18), 0 1px 2px rgba(0, 0, 0, 0.05);
+
+  /* Type */
+  --ui-font-sans: "Inter Variable", Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --ui-font-display: var(--ui-font-sans);
+  --ui-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --ui-display-weight: 600;
+  --ui-display-tracking: -0.02em;
+
+  /* Motion */
+  --ui-ease: cubic-bezier(0.32, 0.72, 0.24, 1);
+  --ui-duration: 180ms;
+}
+
+:where(.dark),
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --ui-canvas: #171719;
+  --ui-surface: #1c1c1f;
+  --ui-surface-2: #232326;
+  --ui-glass: rgba(35, 35, 38, 0.78);
+  --ui-scrim: rgba(0, 0, 0, 0.5);
+
+  --ui-strong: #ffffff;
+  --ui-ink: rgba(255, 255, 255, 0.9);
+  --ui-body: rgba(255, 255, 255, 0.62);
+  --ui-muted: rgba(255, 255, 255, 0.45);
+  --ui-faint: rgba(255, 255, 255, 0.28);
+  --ui-line: rgba(255, 255, 255, 0.08);
+  --ui-line-strong: rgba(255, 255, 255, 0.14);
+  --ui-hover: rgba(255, 255, 255, 0.07);
+
+  --ui-accent: #5b9aff;
+  --ui-accent-ink: #8ab8ff;
+  --ui-accent-soft: rgba(60, 130, 255, 0.18);
+  --ui-accent-edge: rgba(112, 170, 255, 0.45);
+  --ui-on-accent: #0b1220;
+  --ui-highlight: rgba(255, 200, 60, 0.22);
+
+  --ui-neutral-bg: rgba(255, 255, 255, 0.07);
+  --ui-neutral-edge: rgba(255, 255, 255, 0.14);
+  --ui-neutral-ink: rgba(255, 255, 255, 0.7);
+  --ui-teal-bg: rgba(40, 170, 220, 0.16);
+  --ui-teal-edge: rgba(70, 190, 235, 0.42);
+  --ui-teal-ink: #6fd0f2;
+  --ui-indigo-bg: rgba(120, 120, 255, 0.18);
+  --ui-indigo-edge: rgba(150, 150, 255, 0.45);
+  --ui-indigo-ink: #b3b3ff;
+  --ui-blue-bg: rgba(60, 130, 255, 0.18);
+  --ui-blue-edge: rgba(112, 170, 255, 0.45);
+  --ui-blue-ink: #8ab8ff;
+  --ui-violet-bg: rgba(180, 110, 240, 0.17);
+  --ui-violet-edge: rgba(200, 140, 250, 0.42);
+  --ui-violet-ink: #d4a8ff;
+  --ui-orange-bg: rgba(255, 160, 40, 0.17);
+  --ui-orange-edge: rgba(255, 180, 70, 0.45);
+  --ui-orange-ink: #ffc078;
+  --ui-green-bg: rgba(40, 200, 110, 0.17);
+  --ui-green-edge: rgba(60, 220, 130, 0.42);
+  --ui-green-ink: #6fe0a4;
+  --ui-red-bg: rgba(255, 70, 50, 0.2);
+  --ui-red-edge: rgba(255, 120, 100, 0.45);
+  --ui-red-ink: #ff977d;
+
+  --ui-shadow: 0 0 0 0.5px rgba(255, 255, 255, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.4);
+  --ui-shadow-hover: 0 0 0 0.5px rgba(255, 255, 255, 0.14), 0 1px 3px 0 rgba(0, 0, 0, 0.45);
+  --ui-shadow-pop: 0 0 0 0.5px rgba(255, 255, 255, 0.12), 0 16px 36px -12px rgba(0, 0, 0, 0.6), 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+/*
+ * "Soft": the warm pastel palette of the early prototypes.
+ * Cream paper, ink-blue text, peach / sage / lavender / honey accents,
+ * a serif for display text, rounder shapes and diffuse tinted shadows.
+ */
+[data-theme="soft"] {
+  color-scheme: light;
+
+  --ui-canvas: #faf8f5;
+  --ui-surface: #fffdfa;
+  --ui-surface-2: #f4efe9;
+  --ui-glass: rgba(255, 253, 250, 0.8);
+  --ui-scrim: rgba(28, 35, 49, 0.16);
+
+  --ui-strong: #1c2331;
+  --ui-ink: rgba(28, 35, 49, 0.9);
+  --ui-body: rgba(28, 35, 49, 0.66);
+  --ui-muted: rgba(28, 35, 49, 0.48);
+  --ui-faint: rgba(28, 35, 49, 0.28);
+  --ui-line: rgba(120, 88, 60, 0.1);
+  --ui-line-strong: rgba(120, 88, 60, 0.18);
+  --ui-hover: rgba(241, 163, 139, 0.1);
+
+  --ui-accent: #e8826a;
+  --ui-accent-ink: #b8543c;
+  --ui-accent-soft: #fdece4;
+  --ui-accent-edge: rgba(232, 130, 106, 0.35);
+  --ui-on-accent: #ffffff;
+  --ui-highlight: rgba(235, 182, 104, 0.32);
+
+  --ui-neutral-bg: rgba(120, 88, 60, 0.07);
+  --ui-neutral-edge: rgba(120, 88, 60, 0.16);
+  --ui-neutral-ink: #6b5b4e;
+  --ui-teal-bg: #e2efe7;
+  --ui-teal-edge: rgba(84, 150, 118, 0.3);
+  --ui-teal-ink: #3f7a5e;
+  --ui-indigo-bg: #ebebfa;
+  --ui-indigo-edge: rgba(110, 110, 200, 0.28);
+  --ui-indigo-ink: #5a58a8;
+  --ui-blue-bg: #e6f1fb;
+  --ui-blue-edge: rgba(90, 140, 200, 0.28);
+  --ui-blue-ink: #3d6f9e;
+  --ui-violet-bg: #f1e8fa;
+  --ui-violet-edge: rgba(150, 110, 200, 0.28);
+  --ui-violet-ink: #7a55a8;
+  --ui-orange-bg: #fbefd9;
+  --ui-orange-edge: rgba(235, 182, 104, 0.45);
+  --ui-orange-ink: #9a6420;
+  --ui-green-bg: #e2efe7;
+  --ui-green-edge: rgba(84, 150, 118, 0.3);
+  --ui-green-ink: #3f7a5e;
+  --ui-red-bg: #fde4e1;
+  --ui-red-edge: rgba(214, 100, 90, 0.32);
+  --ui-red-ink: #b2443a;
+
+  --ui-radius-sm: 8px;
+  --ui-radius: 12px;
+  --ui-radius-lg: 16px;
+  --ui-radius-xl: 20px;
+  --ui-radius-2xl: 32px;
+
+  --ui-shadow: 0 0 0 0.5px rgba(120, 88, 60, 0.08), 0 2px 8px -2px rgba(232, 130, 106, 0.12);
+  --ui-shadow-hover: 0 0 0 0.5px rgba(120, 88, 60, 0.12), 0 6px 18px -6px rgba(232, 130, 106, 0.2);
+  --ui-shadow-pop: 0 0 0 0.5px rgba(120, 88, 60, 0.1), 0 18px 40px -12px rgba(232, 130, 106, 0.22), 0 4px 12px rgba(28, 35, 49, 0.04);
+
+  --ui-font-sans: "Outfit Variable", Outfit, ui-sans-serif, system-ui, sans-serif;
+  --ui-font-display: "Instrument Serif", Georgia, serif;
+  --ui-display-weight: 400;
+  --ui-display-tracking: -0.01em;
+
+  --ui-ease: cubic-bezier(0.34, 1.3, 0.5, 1);
+  --ui-duration: 240ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --ui-duration: 0ms;
+  }
+}

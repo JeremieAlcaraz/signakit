@@ -1,0 +1,32 @@
+/* Charte Mimi Compo, thème light */
+:root {
+  --canvas: #fafafa; --surface: #fff; --surface-2: #f5f5f5;
+  --strong: #000; --ink: rgba(0,0,0,.88); --muted: rgba(0,0,0,.45);
+  --line: rgba(0,0,0,.06); --line-strong: rgba(0,0,0,.11); --hover: rgba(0,0,0,.045);
+  --accent: #2f7be6;
+  --shadow: 0 0 0 .5px rgba(0,0,0,.06), 0 1px 1px -1px rgba(0,0,0,.1), 0 1px 2px 0 rgba(0,0,0,.05);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 280px; font: 13px/1.4 Inter, ui-sans-serif, system-ui, -apple-system, sans-serif; background: var(--canvas); color: var(--ink); -webkit-font-smoothing: antialiased; }
+header { display: flex; align-items: center; justify-content: space-between; padding: 12px 14px; border-bottom: 1px solid var(--line); background: var(--surface); }
+.brand { display: flex; align-items: center; gap: 8px; font-weight: 600; color: var(--strong); }
+.logo { display: grid; place-items: center; width: 22px; height: 22px; border-radius: 6px; background: var(--strong); color: #fff; font-size: 11px; font-weight: 700; }
+.switch { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); cursor: pointer; }
+.switch input { display: none; }
+.switch i { position: relative; width: 30px; height: 18px; border-radius: 99px; background: var(--line-strong); transition: background .2s; }
+.switch i::after { content: ""; position: absolute; top: 2px; left: 2px; width: 14px; height: 14px; border-radius: 99px; background: #fff; box-shadow: var(--shadow); transition: transform .2s; }
+.switch input:checked + i { background: var(--accent); }
+.switch input:checked + i::after { transform: translateX(12px); }
+ul { list-style: none; padding: 8px; display: flex; flex-direction: column; gap: 2px; }
+li { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 8px; border-radius: 8px; }
+li:hover { background: var(--hover); }
+li span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+li.empty { color: var(--muted); font-size: 12px; text-align: center; padding: 16px 8px; }
+li.empty:hover { background: none; }
+button { height: 24px; padding: 0 9px; border: 0; border-radius: 6px; background: var(--surface); box-shadow: var(--shadow); font: inherit; font-size: 11px; font-weight: 500; color: var(--ink); cursor: pointer; }
+button:hover { background: var(--surface-2); }
+.msg { min-height: 0; padding: 0 14px; font-size: 11px; color: var(--muted); }
+.msg:not(:empty) { padding-bottom: 8px; }
+footer { padding: 10px 14px; border-top: 1px solid var(--line); }
+footer a { color: var(--muted); font-size: 12px; text-decoration: none; }
+footer a:hover { color: var(--ink); }
